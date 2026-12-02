@@ -96,7 +96,7 @@ class ProcessController(BaseController):
 
                 current_chunk = ""
 
-        if len(current_chunk) >= 0:
+        if len(current_chunk.strip()) > 0:
             chunks.append(Document(
                 page_content=current_chunk.strip(),
                 metadata={}
